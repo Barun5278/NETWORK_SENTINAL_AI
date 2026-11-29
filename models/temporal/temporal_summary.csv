@@ -1,0 +1,6 @@
+model_name,volume_mae,volume_rmse,threat_precision,threat_recall,threat_f1,threat_pr_auc,threat_roc_auc,onset_transitions_detected,onset_lead_accuracy,lead_time_seconds,confusion_matrix,mae_improvement_pct
+Persistence Baseline,895.64,1578.81,0.8,0.9524,0.8696,0.9653,0.9631,0/1,0.0,30.0,"[[44, 5], [1, 20]]",0.0
+Moving Average (m=3),1381.19,2128.8,0.5882,0.4762,0.5263,0.5755,0.6424,0/1,0.0,30.0,"[[42, 7], [11, 10]]",-54.21
+Classical ML (Ridge+LogReg),18535.07,32054.79,0.4545,0.2381,0.3125,0.4341,0.3887,0/1,0.0,30.0,"[[43, 6], [16, 5]]",-1969.48
+GRU World Model,1829.66,3430.88,0.0,0.0,0.0,0.885,0.9514,0/1,0.0,30.0,"[[49, 0], [21, 0]]",-104.29
+LSTM World Model,1829.82,3431.07,0.0,0.0,0.0,0.8863,0.9582,0/1,0.0,30.0,"[[49, 0], [21, 0]]",-104.3

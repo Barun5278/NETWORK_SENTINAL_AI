@@ -1,0 +1,72 @@
+# ==========================================
+# Byte-compiled / optimized / DLL files
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.dylib
+*.dll
+
+# ==========================================
+# Virtual Environments & Credentials
+# ==========================================
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# ==========================================
+# Large Datasets & Archives (> 100 MB GitHub Limit)
+# ==========================================
+MachineLearningCSV.zip
+*.zip
+*.tar.gz
+*.pcap
+*.pcapng
+data/raw/*
+!data/raw/README.md
+!data/raw/.gitkeep
+
+# Whitelist small test fixtures
+!data/sample_attack_flows.csv
+!data/sample_test_flows.csv
+
+# ==========================================
+# Node & Frontend Build Artifacts
+# ==========================================
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+build/
+frontend/build/
+.npm
+.eslintcache
+
+# ==========================================
+# Testing & Code Quality
+# ==========================================
+.pytest_cache/
+.coverage
+htmlcov/
+runs/
+wandb/
+checkpoints/
+
+# ==========================================
+# IDE & System Files
+# ==========================================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+Thumbs.db
+Desktop.ini
+*.log
+.kilo/

@@ -1,0 +1,77 @@
+{
+  "predictions": [
+    {
+      "prediction": "ATTACK",
+      "is_attack": true,
+      "attack_probability": 0.9995,
+      "risk_score": 99.9,
+      "severity": "CRITICAL"
+    },
+    {
+      "prediction": "ATTACK",
+      "is_attack": true,
+      "attack_probability": 0.9948,
+      "risk_score": 99.5,
+      "severity": "CRITICAL"
+    },
+    {
+      "prediction": "ATTACK",
+      "is_attack": true,
+      "attack_probability": 0.9995,
+      "risk_score": 100.0,
+      "severity": "CRITICAL"
+    },
+    {
+      "prediction": "ATTACK",
+      "is_attack": true,
+      "attack_probability": 0.9998,
+      "risk_score": 100.0,
+      "severity": "CRITICAL"
+    },
+    {
+      "prediction": "ATTACK",
+      "is_attack": true,
+      "attack_probability": 0.9995,
+      "risk_score": 100.0,
+      "severity": "CRITICAL"
+    },
+    {
+      "prediction": "ATTACK",
+      "is_attack": true,
+      "attack_probability": 0.9997,
+      "risk_score": 100.0,
+      "severity": "CRITICAL"
+    },
+    {
+      "prediction": "ATTACK",
+      "is_attack": true,
+      "attack_probability": 0.9995,
+      "risk_score": 100.0,
+      "severity": "CRITICAL"
+    },
+    {
+      "prediction": "ATTACK",
+      "is_attack": true,
+      "attack_probability": 0.9997,
+      "risk_score": 100.0,
+      "severity": "CRITICAL"
+    },
+    {
+      "prediction": "ATTACK",
+      "is_attack": true,
+      "attack_probability": 0.9995,
+      "risk_score": 99.9,
+      "severity": "CRITICAL"
+    },
+    {
+      "prediction": "ATTACK",
+      "is_attack": true,
+      "attack_probability": 0.9997,
+      "risk_score": 100.0,
+      "severity": "CRITICAL"
+    }
+  ],
+  "total_flows": 10,
+  "attack_count": 10,
+  "benign_count": 0
+}

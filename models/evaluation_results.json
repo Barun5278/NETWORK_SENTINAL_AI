@@ -1,0 +1,149 @@
+{
+  "LogisticRegression": {
+    "model_name": "LogisticRegression",
+    "accuracy": 0.7545164718384697,
+    "precision": 0.4315245478036176,
+    "recall": 0.527479469361971,
+    "f1_binary": 0.4747015349630472,
+    "f1_macro": 0.6572675641533905,
+    "f1_weighted": 0.7630530343085814,
+    "false_positive_rate": 0.18502943650126155,
+    "roc_auc": 0.7425638425465223,
+    "confusion_matrix": [
+      [
+        14535,
+        3300
+      ],
+      [
+        2244,
+        2505
+      ]
+    ],
+    "classification_report": {
+      "BENIGN": {
+        "precision": 0.8662613981762918,
+        "recall": 0.8149705634987384,
+        "f1-score": 0.8398335933437338,
+        "support": 17835.0
+      },
+      "ATTACK": {
+        "precision": 0.4315245478036176,
+        "recall": 0.527479469361971,
+        "f1-score": 0.4747015349630472,
+        "support": 4749.0
+      },
+      "accuracy": 0.7545164718384697,
+      "macro avg": {
+        "precision": 0.6488929729899546,
+        "recall": 0.6712250164303547,
+        "f1-score": 0.6572675641533905,
+        "support": 22584.0
+      },
+      "weighted avg": {
+        "precision": 0.7748442310482441,
+        "recall": 0.7545164718384697,
+        "f1-score": 0.7630530343085814,
+        "support": 22584.0
+      }
+    },
+    "sample_count": 22584
+  },
+  "RandomForest": {
+    "model_name": "RandomForest",
+    "accuracy": 0.9966790648246546,
+    "precision": 0.9957573186253712,
+    "recall": 0.9884186144451463,
+    "f1_binary": 0.9920743950121526,
+    "f1_macro": 0.9949869244350777,
+    "f1_weighted": 0.9966745510746632,
+    "false_positive_rate": 0.00112139052425007,
+    "roc_auc": 0.999803656302187,
+    "confusion_matrix": [
+      [
+        17815,
+        20
+      ],
+      [
+        55,
+        4694
+      ]
+    ],
+    "classification_report": {
+      "BENIGN": {
+        "precision": 0.9969222160044767,
+        "recall": 0.9988786094757499,
+        "f1-score": 0.997899453858003,
+        "support": 17835.0
+      },
+      "ATTACK": {
+        "precision": 0.9957573186253712,
+        "recall": 0.9884186144451463,
+        "f1-score": 0.9920743950121526,
+        "support": 4749.0
+      },
+      "accuracy": 0.9966790648246546,
+      "macro avg": {
+        "precision": 0.9963397673149239,
+        "recall": 0.9936486119604482,
+        "f1-score": 0.9949869244350777,
+        "support": 22584.0
+      },
+      "weighted avg": {
+        "precision": 0.9966772595019364,
+        "recall": 0.9966790648246546,
+        "f1-score": 0.9966745510746632,
+        "support": 22584.0
+      }
+    },
+    "sample_count": 22584
+  },
+  "XGBoost": {
+    "model_name": "XGBoost",
+    "accuracy": 0.9980074388947928,
+    "precision": 0.9945332211942809,
+    "recall": 0.9959991577174142,
+    "f1_binary": 0.9952656496580747,
+    "f1_macro": 0.9970019188480487,
+    "f1_weighted": 0.9980079770582859,
+    "false_positive_rate": 0.0014578076815250911,
+    "roc_auc": 0.999902991100837,
+    "confusion_matrix": [
+      [
+        17809,
+        26
+      ],
+      [
+        19,
+        4730
+      ]
+    ],
+    "classification_report": {
+      "BENIGN": {
+        "precision": 0.9989342607134845,
+        "recall": 0.998542192318475,
+        "f1-score": 0.9987381880380226,
+        "support": 17835.0
+      },
+      "ATTACK": {
+        "precision": 0.9945332211942809,
+        "recall": 0.9959991577174142,
+        "f1-score": 0.9952656496580747,
+        "support": 4749.0
+      },
+      "accuracy": 0.9980074388947928,
+      "macro avg": {
+        "precision": 0.9967337409538827,
+        "recall": 0.9972706750179445,
+        "f1-score": 0.9970019188480487,
+        "support": 22584.0
+      },
+      "weighted avg": {
+        "precision": 0.9980088030143746,
+        "recall": 0.9980074388947928,
+        "f1-score": 0.9980079770582859,
+        "support": 22584.0
+      }
+    },
+    "sample_count": 22584
+  }
+}

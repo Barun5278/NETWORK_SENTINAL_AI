@@ -1,0 +1,117 @@
+[
+  {
+    "model_name": "Persistence Baseline",
+    "volume_mae": 895.64,
+    "volume_rmse": 1578.81,
+    "threat_precision": 0.8,
+    "threat_recall": 0.9524,
+    "threat_f1": 0.8696,
+    "threat_pr_auc": 0.9653,
+    "threat_roc_auc": 0.9631,
+    "onset_transitions_detected": "0/1",
+    "onset_lead_accuracy": 0.0,
+    "lead_time_seconds": 30.0,
+    "confusion_matrix": [
+      [
+        44,
+        5
+      ],
+      [
+        1,
+        20
+      ]
+    ]
+  },
+  {
+    "model_name": "Moving Average (m=3)",
+    "volume_mae": 1381.19,
+    "volume_rmse": 2128.8,
+    "threat_precision": 0.5882,
+    "threat_recall": 0.4762,
+    "threat_f1": 0.5263,
+    "threat_pr_auc": 0.5755,
+    "threat_roc_auc": 0.6424,
+    "onset_transitions_detected": "0/1",
+    "onset_lead_accuracy": 0.0,
+    "lead_time_seconds": 30.0,
+    "confusion_matrix": [
+      [
+        42,
+        7
+      ],
+      [
+        11,
+        10
+      ]
+    ]
+  },
+  {
+    "model_name": "Classical ML (Ridge+LogReg)",
+    "volume_mae": 18535.07,
+    "volume_rmse": 32054.79,
+    "threat_precision": 0.4545,
+    "threat_recall": 0.2381,
+    "threat_f1": 0.3125,
+    "threat_pr_auc": 0.4341,
+    "threat_roc_auc": 0.3887,
+    "onset_transitions_detected": "0/1",
+    "onset_lead_accuracy": 0.0,
+    "lead_time_seconds": 30.0,
+    "confusion_matrix": [
+      [
+        43,
+        6
+      ],
+      [
+        16,
+        5
+      ]
+    ]
+  },
+  {
+    "model_name": "GRU World Model",
+    "volume_mae": 1829.66,
+    "volume_rmse": 3430.88,
+    "threat_precision": 0.0,
+    "threat_recall": 0.0,
+    "threat_f1": 0.0,
+    "threat_pr_auc": 0.885,
+    "threat_roc_auc": 0.9514,
+    "onset_transitions_detected": "0/1",
+    "onset_lead_accuracy": 0.0,
+    "lead_time_seconds": 30.0,
+    "confusion_matrix": [
+      [
+        49,
+        0
+      ],
+      [
+        21,
+        0
+      ]
+    ]
+  },
+  {
+    "model_name": "LSTM World Model",
+    "volume_mae": 1829.82,
+    "volume_rmse": 3431.07,
+    "threat_precision": 0.0,
+    "threat_recall": 0.0,
+    "threat_f1": 0.0,
+    "threat_pr_auc": 0.8863,
+    "threat_roc_auc": 0.9582,
+    "onset_transitions_detected": "0/1",
+    "onset_lead_accuracy": 0.0,
+    "lead_time_seconds": 30.0,
+    "confusion_matrix": [
+      [
+        49,
+        0
+      ],
+      [
+        21,
+        0
+      ]
+    ]
+  }
+]

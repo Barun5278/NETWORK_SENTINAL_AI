@@ -1,0 +1,54 @@
+{
+  "source_dataset": "authentic_flows.csv",
+  "provenance_mode": "AUTHENTIC CHRONOLOGICAL DATA",
+  "window_size": "30s",
+  "window_delta_sec": 30.0,
+  "lookback_steps": 10,
+  "forecast_horizon": 1,
+  "num_macro_states": 243,
+  "num_sequence_samples": 233,
+  "scaler_type": "robust",
+  "splits": {
+    "train_samples": 139,
+    "val_samples": 24,
+    "test_samples": 70,
+    "train_attack_ratio": 0.17985611510791366,
+    "val_attack_ratio": 0.0,
+    "test_attack_ratio": 0.3
+  },
+  "diagnostics": {
+    "total_flow_count": 512212,
+    "benign_count": 225255,
+    "attack_count": 286957,
+    "attack_ratio": 0.5602309200096834,
+    "start_timestamp": "2017-07-07 01:00:00",
+    "end_timestamp": "2017-07-07 05:02:00",
+    "total_duration_seconds": 14520.0,
+    "mean_inter_arrival_sec": 0.028347,
+    "max_inter_arrival_gap_sec": 60.0,
+    "label_distribution": {
+      "BENIGN": 225255,
+      "PortScan": 158930,
+      "DDoS": 128027
+    },
+    "columns_present": 85,
+    "is_strictly_chronological": true
+  },
+  "feature_names": [
+    "flow_count",
+    "packet_count",
+    "byte_count",
+    "mean_duration",
+    "flow_rate_per_sec",
+    "packet_rate_per_sec",
+    "byte_rate_per_sec",
+    "port_entropy",
+    "syn_flag_count",
+    "ack_flag_count",
+    "psh_flag_count",
+    "fin_flag_count",
+    "syn_ratio",
+    "avg_packet_size",
+    "packet_length_std"
+  ]
+}

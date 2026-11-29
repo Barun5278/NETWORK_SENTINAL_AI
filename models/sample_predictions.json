@@ -1,0 +1,77 @@
+{
+  "predictions": [
+    {
+      "prediction": "BENIGN",
+      "is_attack": false,
+      "attack_probability": 0.0001,
+      "risk_score": 0.0,
+      "severity": "LOW"
+    },
+    {
+      "prediction": "BENIGN",
+      "is_attack": false,
+      "attack_probability": 0.0007,
+      "risk_score": 0.1,
+      "severity": "LOW"
+    },
+    {
+      "prediction": "BENIGN",
+      "is_attack": false,
+      "attack_probability": 0.0014,
+      "risk_score": 0.1,
+      "severity": "LOW"
+    },
+    {
+      "prediction": "BENIGN",
+      "is_attack": false,
+      "attack_probability": 0.0012,
+      "risk_score": 0.1,
+      "severity": "LOW"
+    },
+    {
+      "prediction": "BENIGN",
+      "is_attack": false,
+      "attack_probability": 0.0001,
+      "risk_score": 0.0,
+      "severity": "LOW"
+    },
+    {
+      "prediction": "BENIGN",
+      "is_attack": false,
+      "attack_probability": 0.0001,
+      "risk_score": 0.0,
+      "severity": "LOW"
+    },
+    {
+      "prediction": "BENIGN",
+      "is_attack": false,
+      "attack_probability": 0.0001,
+      "risk_score": 0.0,
+      "severity": "LOW"
+    },
+    {
+      "prediction": "BENIGN",
+      "is_attack": false,
+      "attack_probability": 0.0013,
+      "risk_score": 0.1,
+      "severity": "LOW"
+    },
+    {
+      "prediction": "BENIGN",
+      "is_attack": false,
+      "attack_probability": 0.0003,
+      "risk_score": 0.0,
+      "severity": "LOW"
+    },
+    {
+      "prediction": "BENIGN",
+      "is_attack": false,
+      "attack_probability": 0.0001,
+      "risk_score": 0.0,
+      "severity": "LOW"
+    }
+  ],
+  "total_flows": 10,
+  "attack_count": 0,
+  "benign_count": 10
+}
